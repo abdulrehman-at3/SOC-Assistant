@@ -1,0 +1,242 @@
+[
+ {
+  "hostname": "WIN-PC-01",
+  "ip_address": "10.10.10.11",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee06",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-02",
+  "ip_address": "10.10.10.14",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": null,
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-03",
+  "ip_address": "10.10.10.19",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee02",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled (definitions 2 days old)",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-04",
+  "ip_address": "10.10.10.27",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee05",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-05",
+  "ip_address": "10.10.10.33",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee03",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "3 weeks behind"
+  }
+ },
+ {
+  "hostname": "WIN-PC-06",
+  "ip_address": "10.10.10.39",
+  "operating_system": "Windows 10 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": null,
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-07",
+  "ip_address": "10.10.10.45",
+  "operating_system": "Windows 11",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee01",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-08",
+  "ip_address": "10.10.10.52",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee08",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-09",
+  "ip_address": "10.10.10.61",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee07",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-10",
+  "ip_address": "10.10.10.66",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee10",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-11",
+  "ip_address": "10.10.10.72",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee09",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "WIN-PC-12",
+  "ip_address": "10.10.10.88",
+  "operating_system": "Windows 11 Pro",
+  "role": "workstation",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": "employee04",
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "SRV-DC-01",
+  "ip_address": "10.10.20.5",
+  "operating_system": "Windows Server 2022",
+  "role": "domain controller / DNS",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": null,
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "SRV-FILE-01",
+  "ip_address": "10.10.20.10",
+  "operating_system": "Windows Server 2022",
+  "role": "file server",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": null,
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "SRV-DEPLOY-01",
+  "ip_address": "10.10.20.25",
+  "operating_system": "Windows Server 2022",
+  "role": "software deployment",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": null,
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ },
+ {
+  "hostname": "SRV-JUMP-01",
+  "ip_address": "10.10.20.40",
+  "operating_system": "Windows Server 2022",
+  "role": "RDP jump host",
+  "status": "online",
+  "last_seen": "2026-10-02T09:00:00",
+  "logged_in_user": null,
+  "security_status": {
+   "edr": "active",
+   "antivirus": "enabled",
+   "firewall": "enabled",
+   "patch_level": "up to date"
+  }
+ }
+]
