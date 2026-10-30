@@ -1,0 +1,173 @@
+[
+ {
+  "case_id": "INV-2026-000121",
+  "alert_id": "ALT-0951",
+  "analyst": "analyst1",
+  "status": "CLOSED",
+  "verdict": "BENIGN",
+  "created_minutes_ago": 5700,
+  "closed_minutes_ago": 5600,
+  "findings": "Domain belongs to the endpoint vendor's update CDN; lookup came from the update service. No further activity.",
+  "recommended_actions": [
+   "Close as benign"
+  ],
+  "action_notes": "",
+  "evidence": [
+   [
+    "Network",
+    "DNS lookup originated from svchost.exe during a scheduled update window",
+    "LOW"
+   ]
+  ],
+  "notes": [
+   [
+    "analyst1",
+    "Confirmed with IT: vendor update agent rollout.",
+    5650
+   ]
+  ]
+ },
+ {
+  "case_id": "INV-2026-000122",
+  "alert_id": "ALT-0958",
+  "analyst": "analyst2",
+  "status": "CLOSED",
+  "verdict": "FALSE_POSITIVE",
+  "created_minutes_ago": 400,
+  "closed_minutes_ago": 300,
+  "findings": "Five failures were followed by a success from the user's own workstation shortly after a password change. No other hosts or IPs involved.",
+  "recommended_actions": [
+   "Close as benign",
+   "Continue monitoring"
+  ],
+  "action_notes": "",
+  "evidence": [
+   [
+    "Authentication",
+    "All failures originated from the user's own host and ended in a success",
+    "MEDIUM"
+   ]
+  ],
+  "notes": [
+   [
+    "analyst2",
+    "User confirmed they had just changed their password.",
+    340
+   ]
+  ]
+ },
+ {
+  "case_id": "INV-2026-000123",
+  "alert_id": "ALT-0962",
+  "analyst": "analyst1",
+  "status": "CLOSED",
+  "verdict": "FALSE_POSITIVE",
+  "created_minutes_ago": 240,
+  "closed_minutes_ago": 100,
+  "findings": "Developer build script launched from VS Code; recurring daily with the same hash. No network activity or encoded payload.",
+  "recommended_actions": [
+   "Close as benign"
+  ],
+  "action_notes": "Suggest an exception for the build script path.",
+  "evidence": [
+   [
+    "Process",
+    "ExecutionPolicy Bypass used by a recurring build script",
+    "MEDIUM"
+   ]
+  ],
+  "notes": []
+ },
+ {
+  "case_id": "INV-2026-000124",
+  "alert_id": "ALT-0970",
+  "analyst": "analyst2",
+  "status": "RESOLVED",
+  "verdict": "TRUE_POSITIVE",
+  "created_minutes_ago": 180,
+  "closed_minutes_ago": 40,
+  "findings": "Adware installer downloaded by the user was detected and removed by endpoint protection. Host re-scanned clean.",
+  "recommended_actions": [
+   "Collect additional logs",
+   "Reset password"
+  ],
+  "action_notes": "User briefed on installer sources.",
+  "evidence": [
+   [
+    "Process",
+    "Endpoint protection reported malware in the Downloads folder",
+    "HIGH"
+   ]
+  ],
+  "notes": [
+   [
+    "analyst2",
+    "Full scan completed - no persistence found.",
+    60
+   ]
+  ]
+ },
+ {
+  "case_id": "INV-2026-000125",
+  "alert_id": "ALT-1005",
+  "analyst": "analyst1",
+  "status": "INVESTIGATING",
+  "verdict": "NEEDS_INVESTIGATION",
+  "created_minutes_ago": 70,
+  "closed_minutes_ago": null,
+  "findings": "",
+  "recommended_actions": [
+   "Collect additional logs"
+  ],
+  "action_notes": "",
+  "evidence": [
+   [
+    "Authentication",
+    "6 failed logons followed by a success from the user's own workstation",
+    "MEDIUM"
+   ]
+  ],
+  "notes": [
+   [
+    "analyst1",
+    "Waiting for the user to confirm whether they mistyped their password.",
+    55
+   ]
+  ]
+ },
+ {
+  "case_id": "INV-2026-000126",
+  "alert_id": "ALT-1006",
+  "analyst": "analyst2",
+  "status": "ESCALATED",
+  "verdict": "TRUE_POSITIVE",
+  "created_minutes_ago": 600,
+  "closed_minutes_ago": null,
+  "findings": "Executable from an e-mail attachment was detected as malware; quarantine failed and the process connected to an external address on TCP/8443. Lateral activity to the file server followed.",
+  "recommended_actions": [
+   "Isolate endpoint",
+   "Disable account",
+   "Escalate to Incident Response"
+  ],
+  "action_notes": "Contain WIN-PC-03 first; review SRV-FILE-01.",
+  "evidence": [
+   [
+    "Process",
+    "Endpoint protection reported malware; quarantine failed",
+    "HIGH"
+   ],
+   [
+    "Network",
+    "External connection from the detected process on TCP/8443",
+    "MEDIUM"
+   ]
+  ],
+  "notes": [
+   [
+    "analyst2",
+    "Escalated to IR - see related shadow copy deletion alert.",
+    30
+   ]
+  ]
+ }
+]
