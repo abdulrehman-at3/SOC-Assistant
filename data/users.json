@@ -1,0 +1,106 @@
+[
+ {
+  "username": "employee01",
+  "full_name": "Bilal Ahmed",
+  "department": "Finance",
+  "title": "Accounts Officer",
+  "email": "employee01@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee02",
+  "full_name": "Hina Raza",
+  "department": "Human Resources",
+  "title": "HR Executive",
+  "email": "employee02@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee03",
+  "full_name": "Usman Tariq",
+  "department": "Marketing",
+  "title": "Marketing Analyst",
+  "email": "employee03@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee04",
+  "full_name": "Sana Iqbal",
+  "department": "Sales",
+  "title": "Sales Manager",
+  "email": "employee04@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee05",
+  "full_name": "Faisal Mehmood",
+  "department": "Engineering",
+  "title": "Software Engineer",
+  "email": "employee05@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee06",
+  "full_name": "Zainab Shah",
+  "department": "Legal",
+  "title": "Legal Counsel",
+  "email": "employee06@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee07",
+  "full_name": "Kamran Butt",
+  "department": "Finance",
+  "title": "Financial Analyst",
+  "email": "employee07@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee08",
+  "full_name": "Maryam Siddiqui",
+  "department": "Operations",
+  "title": "Operations Lead",
+  "email": "employee08@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee09",
+  "full_name": "Adeel Khan",
+  "department": "Engineering",
+  "title": "QA Engineer",
+  "email": "employee09@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "employee10",
+  "full_name": "Rabia Noor",
+  "department": "Marketing",
+  "title": "Designer",
+  "email": "employee10@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "it.admin",
+  "full_name": "IT Service Desk",
+  "department": "IT Operations",
+  "title": "Systems Administrator",
+  "email": "it.admin@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "svc-backup",
+  "full_name": "Backup Service Account",
+  "department": "IT Operations",
+  "title": "Service account",
+  "email": "svc-backup@corp.example",
+  "status": "active"
+ },
+ {
+  "username": "contractor01",
+  "full_name": "Contract Engineer",
+  "department": "Operations",
+  "title": "External contractor",
+  "email": "contractor01@corp.example",
+  "status": "active"
+ }
+]
