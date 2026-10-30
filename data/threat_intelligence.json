@@ -1,0 +1,102 @@
+[
+ {
+  "indicator": "203.0.113.50",
+  "indicator_type": "ip",
+  "reputation": "malicious",
+  "confidence": 87,
+  "country": "ZZ",
+  "asn": "AS64500",
+  "isp": "Example Hosting Ltd (simulated)",
+  "abuse_reports": 143,
+  "malware_reports": 12,
+  "last_reported": "2026-10-01T22:10:00",
+  "labels": [
+   "c2",
+   "powershell-stager"
+  ],
+  "source": "local"
+ },
+ {
+  "indicator": "198.51.100.23",
+  "indicator_type": "ip",
+  "reputation": "malicious",
+  "confidence": 96,
+  "country": "ZZ",
+  "asn": "AS64501",
+  "isp": "Example Transit Co (simulated)",
+  "abuse_reports": 512,
+  "malware_reports": 0,
+  "last_reported": "2026-10-02T03:58:00",
+  "labels": [
+   "rdp-bruteforce",
+   "scanner"
+  ],
+  "source": "local"
+ },
+ {
+  "indicator": "198.51.100.77",
+  "indicator_type": "ip",
+  "reputation": "suspicious",
+  "confidence": 42,
+  "country": "ZZ",
+  "asn": "AS64502",
+  "isp": "Example Cloud VPS (simulated)",
+  "abuse_reports": 9,
+  "malware_reports": 1,
+  "last_reported": "2026-09-28T11:00:00",
+  "labels": [
+   "rare-port",
+   "unclassified"
+  ],
+  "source": "local"
+ },
+ {
+  "indicator": "192.0.2.10",
+  "indicator_type": "ip",
+  "reputation": "benign",
+  "confidence": 0,
+  "country": "ZZ",
+  "asn": "AS64503",
+  "isp": "Example CDN (simulated)",
+  "abuse_reports": 0,
+  "malware_reports": 0,
+  "last_reported": null,
+  "labels": [
+   "cdn"
+  ],
+  "source": "local"
+ },
+ {
+  "indicator": "192.0.2.53",
+  "indicator_type": "ip",
+  "reputation": "benign",
+  "confidence": 0,
+  "country": "ZZ",
+  "asn": "AS64504",
+  "isp": "Example Resolver (simulated)",
+  "abuse_reports": 0,
+  "malware_reports": 0,
+  "last_reported": null,
+  "labels": [
+   "public-dns"
+  ],
+  "source": "local"
+ },
+ {
+  "indicator": "cdn-update-check.example",
+  "indicator_type": "domain",
+  "reputation": "malicious",
+  "confidence": 80,
+  "country": null,
+  "asn": null,
+  "isp": null,
+  "abuse_reports": 31,
+  "malware_reports": 4,
+  "last_reported": "2026-10-01T21:00:00",
+  "labels": [
+   "c2-domain",
+   "newly-registered"
+  ],
+  "source": "local"
+ }
+]
