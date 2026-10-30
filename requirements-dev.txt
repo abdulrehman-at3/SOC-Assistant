@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=7               # optional: the suite also runs with plain `python -m unittest`
+playwright>=1.40        # optional: tests/e2e_ui_check.py  (then run: playwright install chromium)
